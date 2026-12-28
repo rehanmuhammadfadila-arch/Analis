@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Football Match Analyzer PRO</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">⚽</div><div><b>FOOTBALL ANALYZER</b><small>PRO · MATCH CENTER</small></div></div>
+    <span class="live-tag">DATA STATISTIK</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">FOOTBALL DATA DASHBOARD</p>
+        <h1>Analisis pertandingan<br><span>berbasis statistik.</span></h1>
+        <p class="hero-copy">Lihat jadwal, performa terkini, klasemen, dan perbandingan statistik tim dari data pertandingan.</p>
+      </div>
+      <div class="hero-ball">⚽</div>
+    </section>
+
+    <section class="panel filters">
+      <div class="section-head"><div><p class="eyebrow">MATCH EXPLORER</p><h2>Cari pertandingan</h2></div><span class="muted">API-Football</span></div>
+      <div class="filter-grid">
+        <label>Tanggal pertandingan<input id="matchDate" type="date"></label>
+        <label>Negara / liga<input id="leagueSearch" type="text" placeholder="Contoh: England"></label>
+        <label>Musim<select id="season"></select></label>
+      </div>
+      <div class="actions">
+        <button id="searchBtn" class="primary">Cari pertandingan</button>
+        <button id="todayBtn" class="secondary">Hari ini</button>
+      </div>
+      <p class="hint">Masukkan negara atau nama liga. Jika kolom liga kosong, aplikasi menampilkan pertandingan dari berbagai kompetisi pada tanggal tersebut.</p>
+    </section>
+
+    <section class="content-grid">
+      <section class="panel">
+        <div class="section-head"><div><p class="eyebrow">FIXTURES</p><h2>Daftar pertandingan</h2></div><span id="fixtureCount" class="count">0 pertandingan</span></div>
+        <div id="fixtures" class="fixture-list"><div class="empty">Pilih tanggal, lalu tekan Cari pertandingan.</div></div>
+      </section>
+      <aside class="panel side-panel">
+        <p class="eyebrow">LEAGUE TABLE</p><h2>Klasemen liga</h2>
+        <label class="compact-label">ID liga<input id="standingsLeague" type="number" placeholder="Contoh: 39"></label>
+        <button id="standingsBtn" class="secondary full">Tampilkan klasemen</button>
+        <div id="standings" class="standings-list"><div class="empty">Masukkan ID liga untuk melihat klasemen.</div></div>
+      </aside>
+    </section>
+
+    <section id="analysisPanel" class="panel analysis hidden">
+      <div class="section-head"><div><p class="eyebrow">MATCH REPORT</p><h2>Analisis dua tim</h2></div><button id="closeAnalysis" class="icon-btn" aria-label="Tutup">✕</button></div>
+      <div id="matchTitle" class="match-title"></div>
+      <div id="teamCompare" class="team-compare"></div>
+      <div class="analysis-note">Ringkasan ini bersifat informatif dan berdasarkan data historis yang tersedia. Statistik tidak menjamin hasil pertandingan.</div>
+    </section>
+
+    <footer>
+      <b>FOOTBALL MATCH ANALYZER PRO</b>
+      <span>Data disediakan oleh API-Football · Bukan layanan taruhan atau prediksi taruhan.</span>
+    </footer>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

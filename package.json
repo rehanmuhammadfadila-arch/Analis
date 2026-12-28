@@ -1,0 +1,13 @@
+{
+  "name": "football-match-analyzer-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplikasi web analisis statistik sepak bola berbasis API-Football",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^39.2.2"
+  }
+}
